@@ -10,7 +10,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Contributions Welcome](https://img.shields.io/badge/contributions-welcome-brightgreen.svg)](https://github.com/orgs/ai-startup-curriculum/repositories)
-[![Repositories: 8](https://img.shields.io/badge/repositories-8-blue.svg)](https://github.com/orgs/ai-startup-curriculum/repositories)
+[![Repositories: 10](https://img.shields.io/badge/repositories-10-blue.svg)](https://github.com/orgs/ai-startup-curriculum/repositories)
 
 🌐 **Website:** [ai-startup-curriculum.github.io](https://ai-startup-curriculum.github.io/) · part of the [AI Career Curriculum](https://ai-curriculum-project.github.io/) · 📊 [Completeness matrix](https://github.com/ai-startup-curriculum/.github/blob/main/COMPLETENESS_MATRIX.md)
 
@@ -20,8 +20,8 @@ This org covers **turning it into a company** — the operating knowledge techni
 
 **At a glance:**
 
-- 🏢 **8 curriculum repositories** (one self-contained repo per curriculum)
-- 📚 **8 role tracks**
+- 🏢 **10 curriculum repositories** (9 learning + 1 solutions)
+- 📚 **9 role tracks**
 - 🧭 Start with **Startup Foundations**, then follow your role pathway
 
 ## 🧭 The Three-Axis Model
@@ -52,6 +52,7 @@ One of 6 sibling orgs in the **AI Career Curriculum ecosystem**, organized by wh
 | **Startup Foundations** | How startups work as a system, the dependency graph, stages, founder operating basics, reading the numbers | [📗 Curriculum](https://github.com/ai-startup-curriculum/startup-foundations) |
 | **Founder / CEO** | Customer discovery, business modeling, runway, pre-seed to seed fundraising, SAFEs & cap tables, founder-led sales | [📗 Curriculum](https://github.com/ai-startup-curriculum/founder-ceo-curriculum) |
 | **Co-Founder / CTO** | Architecture under uncertainty, build vs. buy, first engineering hires, tech debt as a business decision, scaling | [📗 Curriculum](https://github.com/ai-startup-curriculum/cto-curriculum) |
+| **Founding Designer** | The founding designer role at an AI startup, Designing AI product experiences, Design system and brand from zero, Prototyping and shipping at founding | [📘 Learning](https://github.com/ai-startup-curriculum/founding-designer-learning) · [✅ Solutions](https://github.com/ai-startup-curriculum/founding-designer-solutions) |
 | **Startup Product & GTM** | Problem validation, PMF signals, positioning, ICP, founder-led sales, pricing & packaging, demand generation | [📗 Curriculum](https://github.com/ai-startup-curriculum/startup-product-gtm-curriculum) |
 | **Founding CPO / Head of Product** | Discovery to PMF, prioritization, outcome roadmaps, discovery/delivery cadence, experimentation & AI evals | [📗 Curriculum](https://github.com/ai-startup-curriculum/cpo-curriculum) |
 | **Startup Finance & Fundraising** | Startup accounting, unit economics, three-statement forecasting, cap tables, convertibles, valuation, fundraising | [📗 Curriculum](https://github.com/ai-startup-curriculum/startup-finance-fundraising-curriculum) |
